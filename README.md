@@ -34,7 +34,7 @@ Claude activates this skill automatically when you mention DAX, Power BI, TMDL, 
 
 ## 💡 Why this exists
 
-I built a 5-page brewery dashboard through Claude Code over an entire day. I hit every wall:
+I built a 5-page enterprise dashboard through Claude Code over an entire day. I hit every wall:
 
 - The PBIP visual schema is **undocumented** — `projections` under `visual` crashes Power BI with a cryptic error
 - **Donut charts use `Values`** instead of `Y` (unlike every other chart) — silently fails validation
@@ -183,7 +183,7 @@ powerbi-claude-skills/
 ├── 📄 README.md                             ← You are here
 ├── 📄 LICENSE                                ← MIT
 ├── 🎨 assets/
-│   └── logo.svg                             ← 8-bit brewery logo
+│   └── logo.svg                             ← 8-bit pixel-art logo
 └── 🧠 skills/
     └── sqlbi-powerbi-guide/
         ├── SKILL.md                         ← Main skill (11KB, 30+ triggers)
@@ -219,14 +219,14 @@ powerbi-claude-skills/
 
 The skill teaches Claude to apply **this design system** to every dashboard:
 
-### Warm Cocoa Dark Theme
+### Warm Dark Theme
 
 ```
 ┌──────────────────────────────────────────────────────┐
-│  Canvas        #1A0F0A  ░░░  Deep cocoa background   │
+│  Canvas        #1A0F0A  ░░░  Deep warm background    │
 │  Card Surface  #2D1B11  ▓▓▓  5-10% lighter than bg   │
 │  Border        #3D2B1A  ═══  Subtle warm divider     │
-│  Accent        #D97706  ███  Amber / copper          │
+│  Accent        #D97706  ███  Amber accent            │
 │  Accent Light  #F59E0B  ░░░  Highlights / hover      │
 │  Text Primary  #FFFFFF  ███  Values & headings       │
 │  Text Muted    #A89280  ░░░  Labels & categories     │
@@ -346,14 +346,14 @@ If existing pages use schema v2.1.0 and you create new pages with v2.3.0, valida
 
 <br/>
 
-## 🧪 Real-world project
+## 🧪 Battle-tested
 
-This skill was **forged** building the **Copper Kettle Brewery dashboard**:
-- 📊 5 pages (Executive, Sales, POS & Customer, Production, Inventory)
+This skill was **forged** building a real production dashboard:
+- 📊 5 pages (Executive, Sales, Customer, Production, Inventory)
 - 📈 61 visuals bound to live data
 - 🧮 20 DAX measures across 5 fact tables
-- 🏛️ 24-table star schema (brewery data warehouse)
-- 🎨 Warm Cocoa monochrome theme with copper accent
+- 🏛️ 24-table star schema data warehouse
+- 🎨 Warm dark monochrome theme with amber accent
 - ⚡ Built entirely through Claude Code + PBIR-CLI + pbi-cli
 
 <br/>
@@ -397,7 +397,7 @@ Standing on the shoulders of giants:
 
 <div align="center">
 
-### Built with Claude Code ⚡ Powered by SQLBI patterns 📊 Styled like a brewery 🍺
+### Built with Claude Code ⚡ Powered by SQLBI patterns 📊 Designed for production
 
 <br/>
 
